@@ -162,14 +162,10 @@ static NSString *KayokoHTTPStatusMessage(NSInteger statusCode);
 #pragma mark - Authorization State
 
 + (BOOL)hasAuthorizationPassFlagWithError:(NSError **)error {
-#if DEBUG || TARGET_OS_SIMULATOR
-    HBLogDebug(@"Kayoko: Havoc authorization check bypassed for debug/simulator build");
+    // GPLv3 exercise: authorization gate removed in this fork build.
+    // The software is free software; recipients may modify it under GPL terms.
+    (void)error;
     return YES;
-#else
-    NSData *flagData = KayokoCopyKeychainData(kKayokoAuthorizationFlagService, kKayokoAuthorizationFlagAccount,
-                                              kKayokoAppleAccessGroup, error);
-    return [flagData length] > 0;
-#endif
 }
 
 + (BOOL)setAuthorizationPassFlagWithError:(NSError **)error {
