@@ -28,3 +28,5 @@ For simulator setup and build instructions, see [Simulator Builds](docs/simulato
 Kayoko is distributed under [GPLv3](COPYING). Paid distribution does not remove recipients' GPLv3 rights to copy, modify, and redistribute the software.
 
 This maintained fork is not affiliated with or endorsed by the original author.
+
+# fork-build: enable actions registration
